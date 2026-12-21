@@ -1,173 +1,157 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Doomsday watch guide</title>
-<meta name="claude:search" content="A fan-made Avengers: Doomsday watch guide. Tick off what to watch beforehand as a clock moves toward midnight, then see what comes next with Secret Wars. Dark animated doomsday theme with three original guide characters.">
-<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sameer Naik | AWS Cloud &amp; DevOps</title>
+<meta name="description" content="Portfolio of Sameer Naik, BCA graduate from Pune building on AWS and learning DevOps.">
 <style>
-:root{color-scheme:dark;--bg:#14201c;--panel:#1d2e27;--ink:#e6e9df;--mute:#a3b3a8;--rust:#e0703a;--line:#3b5347;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif}
-main{max-width:680px;margin:auto;padding:24px 18px 60px}
-h1,h2{font-family:'Pirata One',Georgia,serif;font-weight:400;line-height:1.05;margin:0 0 12px}
-h1{font-size:clamp(3rem,13vw,5.5rem)}
-h2{font-size:2.2rem;color:var(--rust);margin-top:52px}
-header{text-align:center}
-svg{width:min(230px,65vw);display:block;margin:18px auto 6px}
-p{margin:0 0 12px}
-small,.why{color:var(--mute)}
-label{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer}
-input{width:21px;height:21px;margin-top:3px;accent-color:var(--rust);flex:none}
-input:checked+span b{text-decoration:line-through;color:var(--mute)}
-.why{display:block;font-size:.93rem}
-details{background:var(--panel);border-left:3px solid var(--rust);padding:13px 16px;margin:10px 0}
-summary{cursor:pointer;font-weight:600}
-details p{margin:10px 0 0}
-:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
-.cast{display:flex;justify-content:center;gap:8px;margin-top:20px}
-.cast button{background:none;border:0;color:var(--ink);font:inherit;cursor:pointer;width:33%;padding:0}
-.cast svg{width:100%;max-width:130px;margin:auto;animation:float 3s ease-in-out infinite}
-.cast button:nth-child(2) svg{animation-delay:-1s}.cast button:nth-child(3) svg{animation-delay:-2s}
-.cast button.hop svg{animation:hop .6s}
-.eye{animation:blink 4s infinite;transform-box:fill-box;transform-origin:center}
-#say{min-height:3.2em;text-align:center;margin-top:8px}
-.ember{position:fixed;bottom:-10px;width:5px;height:5px;border-radius:50%;background:var(--rust);pointer-events:none;animation:rise linear infinite}
-h1{animation:glow 3s ease-in-out infinite alternate}
-details[open] p{animation:in .4s}
-@keyframes float{50%{transform:translateY(-10px)}}
-@keyframes hop{40%{transform:translateY(-28px) rotate(8deg)}}
-@keyframes blink{95%{transform:scaleY(.1)}}
-@keyframes rise{to{transform:translate(40px,-105vh);opacity:0}}
-@keyframes glow{to{text-shadow:0 0 22px var(--rust)}}
-@keyframes in{from{opacity:0;transform:translateY(8px)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.ember{display:none}}
-
+:root{--red:#d91f16;--deep:#6e0905;--ink:#1c0302;--cream:#fff0e3;--font-d:"Arial Black","Archivo Black",Impact,sans-serif;--font-b:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:linear-gradient(#090d1c,#2a1638 45vh,#14201c 100vh) no-repeat #14201c}
-main{max-width:860px;position:relative;z-index:1}
-#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
-header{min-height:92vh;display:flex;flex-direction:column;justify-content:center}
-h1{font-size:clamp(3.6rem,15vw,8.5rem);background:linear-gradient(#fff3c4,#e0703a 60%,#a02c3c);-webkit-background-clip:text;background-clip:text;color:transparent;animation:flare 3s ease-in-out infinite alternate}
-@keyframes flare{to{filter:drop-shadow(0 0 24px #e0703a)}}
-header>svg{filter:drop-shadow(0 0 30px #e0703a88)}
-.go{display:inline-block;align-self:center;margin-top:14px;padding:12px 28px;border-radius:40px;background:var(--rust);color:#14201c;font-weight:600;text-decoration:none}
-#city{display:block;width:100vw;height:auto;margin-left:calc(50% - 50vw)}
-h2{font-size:clamp(2.6rem,8vw,4rem);text-align:center;margin-top:70px}
-#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:22px}
-label{background:linear-gradient(140deg,#243a31,#1b2233);border:1px solid var(--line);border-radius:14px;padding:18px;transition:transform .25s,box-shadow .25s,border-color .25s}
-label:hover{transform:translateY(-5px);box-shadow:0 12px 30px #0008;border-color:var(--rust)}
-label:has(:checked){border-color:#e8b84a;box-shadow:0 0 20px #e8b84a55}
-.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;height:8px;background:#0006;border-radius:8px;margin-top:18px}
-#fill{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,#a02c3c,#e8b84a);transition:width .5s}
-#count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0;text-align:center}
-#count div{background:#0007;border:1px solid var(--line);border-radius:12px;padding:12px 2px;color:var(--mute)}
-#count b{display:block;font:clamp(2rem,9vw,3.6rem) 'Pirata One',serif;color:#e8b84a}
-details{border-radius:12px;transition:transform .2s}
-details:hover{transform:translateX(6px)}
+body{background:var(--red);color:var(--cream);font-family:var(--font-b);font-size:19px;line-height:1.65}
+#cloud{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+main,nav{position:relative;z-index:1}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cream);outline-offset:4px}
+nav{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.2rem clamp(1.2rem,5vw,4rem);font-family:var(--font-d);font-size:.95rem}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;padding:2rem clamp(1.2rem,5vw,4rem)}
+h1{font-family:var(--font-d);font-size:clamp(3.2rem,17vw,16rem);line-height:.9;letter-spacing:-.03em;display:flex;flex-wrap:wrap;color:var(--cream);text-shadow:0 .04em 0 var(--deep)}
+h1 span{display:inline-block;transform-origin:50% 100%;animation:swell 3.2s ease-in-out infinite}
+@keyframes swell{0%,100%{transform:scale(1,1)}50%{transform:scale(1.14,1.32)}}
+.hero p{max-width:34ch;margin-top:2.2rem;font-size:clamp(1.2rem,2.4vw,1.7rem);line-height:1.4}
+section{padding:clamp(3.5rem,9vw,7rem) clamp(1.2rem,5vw,4rem);border-top:3px solid var(--ink)}
+h2{font-family:var(--font-d);font-size:clamp(2rem,6vw,4.5rem);line-height:1;margin-bottom:2rem;letter-spacing:-.02em}
+.wrap{max-width:62rem}
+.wrap p+p{margin-top:1.1rem}
+.projects{display:grid;gap:1.6rem;max-width:62rem}
+.proj{background:var(--ink);padding:clamp(1.3rem,3vw,2.2rem);border-left:10px solid var(--cream)}
+.proj h3{font-family:var(--font-d);font-size:1.5rem;margin-bottom:.6rem}
+.proj ul{margin:.9rem 0 1.2rem 1.2rem}
+.btn{display:inline-block;background:var(--cream);color:var(--ink);padding:.7rem 1.3rem;font-family:var(--font-d);font-size:.95rem;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--deep)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.6rem 2.4rem;max-width:62rem}
+.skills h3{font-family:var(--font-d);font-size:1.15rem;margin-bottom:.5rem}
+.skills li{list-style:none;padding:.15rem 0}
+.tl{max-width:62rem;display:grid;gap:1.6rem}
+.tl div{border-bottom:2px solid var(--deep);padding-bottom:1.2rem}
+.tl h3{font-family:var(--font-d);font-size:1.25rem}
+.contact a.big{font-family:var(--font-d);font-size:clamp(1.3rem,5vw,3.4rem);word-break:break-all;line-height:1.1}
+.contact p{margin-bottom:1.4rem}
+footer{position:relative;z-index:1;padding:2rem clamp(1.2rem,5vw,4rem);font-size:.9rem;background:var(--ink)}
+@media (prefers-reduced-motion:reduce){h1 span{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<canvas id="sky" aria-hidden="true"></canvas>
-<main>
-<header>
-<h1>Doomsday is here</h1>
-<p>Catch up, watch the film, then find out what comes next.</p>
-<svg viewBox="0 0 200 200" role="img" aria-label="Clock moving toward midnight as you tick titles">
-<circle cx="100" cy="100" r="92" fill="#1d2e27" stroke="#3b5347" stroke-width="6"/>
-<path d="M100 16v18M184 100h-18M100 184v-18M16 100h18" stroke="#e6e9df" stroke-width="4"/>
-<line id="hand" x1="100" y1="100" x2="100" y2="32" stroke="#e0703a" stroke-width="6" stroke-linecap="round" style="transform-origin:100px 100px;transition:transform .5s"/>
-<circle cx="100" cy="100" r="8" fill="#e6e9df"/>
-</svg>
-<p id="status" aria-live="polite"></p>
-<div class="cast"><button type="button" data-say="Tick your first title and I’ll light the way."><svg viewBox="0 0 120 125" aria-hidden="true"><path d="M45 25q15-28 30 0" fill="none" stroke="#a3b3a8" stroke-width="5"/><rect x="30" y="25" width="60" height="70" rx="14" fill="#e8b84a"/><path d="M45 95v20M75 95v20" stroke="#a3b3a8" stroke-width="8"/><g class="eye" fill="#14201c"><circle cx="48" cy="52" r="4"/><circle cx="72" cy="52" r="4"/></g></svg>Tock the lantern bot</button><button type="button" data-say="Spoilers stay shut until you open them."><svg viewBox="0 0 120 125" aria-hidden="true"><path d="M25 118L60 45l35 73z" fill="#6b5b95"/><circle cx="60" cy="42" r="28" fill="#f0c9a0"/><path d="M28 32L60 0l32 32z" fill="#3f6f8f"/><g class="eye" fill="#14201c"><circle cx="48" cy="44" r="4"/><circle cx="72" cy="44" r="4"/></g></svg>Mira the sky watcher</button><button type="button" data-say="Slow is fine. Secret Wars is a year away."><svg viewBox="0 0 120 125" aria-hidden="true"><ellipse cx="55" cy="85" rx="45" ry="33" fill="#5f8f5a"/><circle cx="55" cy="80" r="19" fill="#e6e9df"/><path d="M55 80V67M55 80h10" stroke="#14201c" stroke-width="3"/><circle cx="60" cy="42" r="23" fill="#9fc48a"/><path d="M28 112v8M82 112v8" stroke="#9fc48a" stroke-width="12"/><g class="eye" fill="#14201c"><circle cx="48" cy="38" r="4"/><circle cx="72" cy="38" r="4"/></g></svg>Bram the clock tortoise</button></div>
-<p id="say" aria-live="polite">Tap a guide to hear from them.</p>
-<a class="go" href="#before">Start the watch list</a>
+<canvas id="cloud" aria-hidden="true"></canvas>
+<nav aria-label="Main">
+<a href="#top">Sameer Naik</a>
+<span><a href="#about">About</a> &nbsp; <a href="#projects">Projects</a> &nbsp; <a href="#skills">Skills</a> &nbsp; <a href="#learning">Learning</a> &nbsp; <a href="#contact">Contact</a></span>
+</nav>
+<main id="top">
+<header class="hero">
+<h1 aria-label="Sameer"><span aria-hidden="true">S</span><span aria-hidden="true">A</span><span aria-hidden="true">M</span><span aria-hidden="true">E</span><span aria-hidden="true">E</span><span aria-hidden="true">R</span></h1>
+<p>I build and learn cloud infrastructure on AWS, and I'm looking for a Cloud or DevOps internship.</p>
 </header>
-<svg id="city" viewBox="0 0 800 120" aria-hidden="true" style="width:100vw;margin-bottom:0"><path fill="#3a1f3d" d="M0 120V70h40V40l30 14v30h35V25h25v10l20-8v60h45V55h50v30h30V15l18 12 10-9v70h55V60l35-20v45h40V30h45v55h30V50l28 10v25h40V20h22v65h50V48h42v37h37V62h38v58z"/><path fill="#0d1512" d="M0 120V95h60V72l22 12v12h70V66h38v28h80V80l30-14v34h90V74h50v24h75V62l26 16v18h85V76h55v22h65V70h34v24h20v26z"/></svg>
 
-<h2 id="before">Before the movie</h2>
-<p>Short on time? Director Joe Russo’s shortest list is Endgame and Loki. The rest add background.</p>
-<div class="bar"><span id="fill"></span></div>
-<div id="list"></div>
+<section id="about">
+<h2>About me</h2>
+<div class="wrap">
+<p>I'm Sameer Naik, a BCA graduate (July 2026, CGPA 8.9) based in Pune. I'm a fresher, so everything on this page comes from projects and training, not from a full-time job.</p>
+<p>I like the point where an app meets the infrastructure under it: networks, load balancers, scaling groups and databases. I build these myself on AWS so I understand how each part behaves.</p>
+</div>
+</section>
 
-<h2>Countdown to Secret Wars</h2>
-<div id="count"></div>
-<h2>After the movie</h2>
-<p>These are safe to read. Story hints stay closed until you open them.</p>
-<details open><summary>The next film</summary><p><i>Avengers: Secret Wars</i> is due on December 17, 2027. It concludes the Multiverse Saga, again directed by Joe and Anthony Russo.</p></details>
-<details><summary>Should I stay for the credits? (mild spoiler)</summary><p>Bonus footage after the credits is reported to play only at Infinity Vision screenings.</p></details>
-<details><summary>What does the bonus footage point to? (spoiler)</summary><p>It says God Emperor Doom will return in <i>Secret Wars</i>, and shows Red Hulks and dinosaurs.</p></details>
-<details><summary>What should I rewatch while waiting?</summary><p>Doomsday itself, then anything you skipped above. Watch how Reed Richards and Victor von Doom relate to each other.</p></details>
-<details><summary>After Secret Wars</summary><p>An <i>X-Men</i> film is dated May 5, 2028.</p></details>
-<p><small>Unofficial fan guide. Checked December 21, 2026; dates can change.</small></p>
+<section id="projects">
+<h2>Projects</h2>
+<div class="projects">
+<article class="proj">
+<h3>Three-tier architecture on AWS</h3>
+<p>A web application split into presentation, application and database tiers, with each tier isolated inside its own network layer.</p>
+<ul>
+<li>Custom VPC with two Application Load Balancers</li>
+<li>Nginx and PHP servers in Auto Scaling Groups</li>
+<li>RDS MySQL for the database tier</li>
+<li>CloudWatch for monitoring</li>
+</ul>
+<a class="btn" href="https://github.com/Sameern10/three-tier-architecture-aws">View on GitHub</a>
+</article>
+<article class="proj">
+<h3>Serverless application on AWS</h3>
+<p>A project built only with AWS services, covering the core serverless set. It is still in progress, and the code will go on my GitHub when it's ready.</p>
+<a class="btn" href="https://github.com/Sameern10">See my GitHub</a>
+</article>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div><h3>Cloud</h3><ul><li>AWS: VPC, EC2, ALB, Auto Scaling, RDS, CloudWatch</li><li>Serverless services</li></ul></div>
+<div><h3>DevOps</h3><ul><li>Git and GitHub</li><li>Jenkins</li><li>Docker</li><li>Terraform (learning)</li></ul></div>
+<div><h3>Systems</h3><ul><li>Linux command line</li><li>Cron jobs and user management</li><li>Nginx</li></ul></div>
+</div>
+</section>
+
+<section id="learning">
+<h2>Education and learning</h2>
+<div class="tl">
+<div><h3>Bachelor of Computer Applications</h3><p>Completed July 2026 with a CGPA of 8.9.</p></div>
+<div><h3>Cloud and DevOps certification, Ethans Tech Academy</h3><p>In progress, expected December 2026.</p></div>
+<div><h3>Certified Python Developer</h3><p>Enrolled December 2026.</p></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+<p>I'm open to AWS Cloud and DevOps internships. Email is the quickest way to reach me.</p>
+<p><a class="big" href="mailto:naik22475@gmail.com">naik22475@gmail.com</a></p>
+<a class="btn" href="https://github.com/Sameern10">GitHub: Sameern10</a>
+</section>
 </main>
+<footer>Sameer Naik, Pune, India</footer>
+
 <script>
-const films=[
-["Avengers: Endgame","2019 film. Where the team was left."],
-["Loki, seasons 1 and 2","Series. How the multiverse opens up."],
-["Doctor Strange in the Multiverse of Madness","2022 film. What happens when realities collide."],
-["Deadpool & Wolverine","2024 film. A bridge to the Fox X-Men worlds."],
-["Captain America: Brave New World","2025 film. The new Captain America."],
-["Thunderbolts*","2025 film. A new team joins the board."],
-["The Fantastic Four: First Steps","2025 film. Meet Reed Richards and his family."],
-["X-Men and X2","2000 and 2003 films. A start for X-Men newcomers."]];
-const KEY="doom-watched";
-let done=[];
-try{done=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
-const list=document.getElementById("list");
-films.forEach(([name,why])=>{
-  const l=document.createElement("label");
-  l.innerHTML=`<input type="checkbox"><span><b>${name}</b><span class="why">${why}</span></span>`;
-  const box=l.firstChild;
-  box.checked=done.includes(name);
-  box.onchange=()=>{done=box.checked?[...done,name]:done.filter(n=>n!==name);
-    try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}
-    update()};
-  list.append(l);
-});
-function update(){
-  const n=done.length,t=films.length;
-  document.getElementById("fill").style.width=n/t*100+"%";
-  document.getElementById("hand").style.transform=`rotate(${-90*(1-n/t)}deg)`;
-  document.getElementById("status").textContent=n===t?"Midnight. You’re ready for Doom.":`${n} of ${t} watched. Each tick moves the clock toward midnight.`;
+(function(){
+var c=document.getElementById('cloud'),x=c.getContext('2d');
+var W,H,cell=13,mx=-999,my=-999;
+var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function hash(i,j){var n=Math.sin(i*127.1+j*311.7)*43758.5453;return n-Math.floor(n)}
+function sm(t){return t*t*(3-2*t)}
+function vn(px,py){var i=Math.floor(px),j=Math.floor(py),fx=sm(px-i),fy=sm(py-j);
+var a=hash(i,j),b=hash(i+1,j),d=hash(i,j+1),e=hash(i+1,j+1);
+return a+(b-a)*fx+(d-a)*fy+(a-b-d+e)*fx*fy}
+function fbm(px,py){var s=0,a=.55,f=1;for(var o=0;o<4;o++){s+=a*vn(px*f,py*f);f*=2.1;a*=.5}return s}
+function size(){W=c.width=innerWidth;H=c.height=innerHeight}
+function draw(t){
+x.clearRect(0,0,W,H);
+var sc=.0045,tt=t*.00006;
+var cols=Math.ceil(W/cell)+1,rows=Math.ceil(H/cell)+1;
+for(var r=0;r<rows;r++){
+for(var q=0;q<cols;q++){
+var px=q*cell+(r%2?cell/2:0),py=r*cell;
+var n=fbm(px*sc+tt*3,py*sc-tt);
+var m=fbm(px*sc*.5-tt*2+9,py*sc*.5+tt*2);
+var v=n*.7+m*.5;
+var dx=px-mx,dy=py-my,dd=dx*dx+dy*dy;
+if(dd<22500)v+=(1-Math.sqrt(dd)/150)*.22;
+var rad=(v-.42)*cell*1.15;
+if(rad<.5)continue;
+if(rad>cell*.62)rad=cell*.62;
+x.fillStyle=v>.78?'rgba(255,240,227,.55)':(v>.6?'rgba(40,3,2,.55)':'rgba(110,9,5,.6)');
+x.beginPath();x.arc(px,py,rad,0,6.2832);x.fill();
+}}
 }
-update();
-document.querySelectorAll(".cast button").forEach(b=>b.onclick=()=>{
-  document.getElementById("say").textContent=b.dataset.say;
-  b.classList.remove("hop");void b.offsetWidth;b.classList.add("hop")});
-for(let i=0;i<24;i++){const e=document.createElement("i");e.className="ember";
-  e.style.cssText=`left:${Math.random()*96}%;animation-duration:${6+Math.random()*8}s;animation-delay:-${Math.random()*14}s`;
-  document.body.append(e)}
-const cv=document.getElementById("sky"),cx=cv.getContext("2d");
-const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
-let W,H,stars=[],meteors=[],sparks=[];
-function size(){W=cv.width=innerWidth;H=cv.height=innerHeight;
-  stars=Array.from({length:110},()=>[Math.random()*W,Math.random()*H,Math.random()*1.6+.3,Math.random()*6])}
-addEventListener("resize",size);size();
-function frame(t){
-  cx.clearRect(0,0,W,H);
-  stars.forEach(([x,y,r,p])=>{cx.globalAlpha=.35+.35*Math.sin(t/600+p);cx.fillStyle="#fff";cx.fillRect(x,y,r,r)});
-  if(!calm&&Math.random()<.015)meteors.push({x:Math.random()*W*1.3,y:-20,v:5+Math.random()*6});
-  cx.globalAlpha=.8;cx.lineWidth=2;
-  meteors=meteors.filter(m=>m.y<H);
-  meteors.forEach(m=>{const g=cx.createLinearGradient(m.x,m.y,m.x+70,m.y-70);
-    g.addColorStop(0,"#ffd08a");g.addColorStop(1,"transparent");cx.strokeStyle=g;
-    cx.beginPath();cx.moveTo(m.x,m.y);cx.lineTo(m.x+70,m.y-70);cx.stroke();m.x-=m.v;m.y+=m.v});
-  sparks=sparks.filter(p=>p.life>0);
-  sparks.forEach(p=>{cx.globalAlpha=p.life/60;cx.fillStyle=p.c;cx.fillRect(p.x,p.y,4,4);p.x+=p.dx;p.y+=p.dy;p.dy+=.12;p.life--});
-  if(!calm)requestAnimationFrame(frame)}
-requestAnimationFrame(frame);
-document.getElementById("list").addEventListener("change",e=>{
-  if(calm||!e.target.checked)return;
-  const r=e.target.getBoundingClientRect();
-  for(let i=0;i<40;i++)sparks.push({x:r.x,y:r.y,dx:Math.random()*8-4,dy:-Math.random()*6,life:60,c:["#e8b84a","#e0703a","#fff3c4"][i%3]})});
-function tick(){
-  let s=Math.max(0,Math.floor((new Date(2027,11,17)-Date.now())/1000));
-  const v=[["days",86400],["hours",3600],["minutes",60],["seconds",1]].map(([n,u])=>{const k=Math.floor(s/u);s%=u;return`<div><b>${k}</b>${n}</div>`});
-  document.getElementById("count").innerHTML=v.join("")}
-tick();setInterval(tick,1000);
+function loop(t){draw(t);requestAnimationFrame(loop)}
+size();
+addEventListener('resize',function(){size();if(still)draw(0)});
+addEventListener('pointermove',function(e){mx=e.clientX;my=e.clientY});
+var sp=document.querySelectorAll('h1 span');
+for(var k=0;k<sp.length;k++)sp[k].style.animationDelay=(k*.18)+'s';
+if(still)draw(0);else requestAnimationFrame(loop);
+})();
 </script>
 </body>
 </html>
