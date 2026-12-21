@@ -6,54 +6,84 @@
 <title>Sameer Naik | AWS Cloud &amp; DevOps</title>
 <meta name="description" content="Portfolio of Sameer Naik, BCA graduate from Pune building on AWS and learning DevOps.">
 <style>
-:root{--red:#d91f16;--deep:#6e0905;--ink:#1c0302;--cream:#fff0e3;--font-d:"Arial Black","Archivo Black",Impact,sans-serif;--font-b:Georgia,"Times New Roman",serif}
+:root{--bg:#1d36e8;--deep:#0b1670;--ink:#070d3d;--cream:#f3f0e6;--lime:#d7ff4a;--font-d:"Arial Black","Archivo Black",Impact,sans-serif;--font-b:Georgia,"Times New Roman",serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--red);color:var(--cream);font-family:var(--font-b);font-size:19px;line-height:1.65}
-#cloud{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+body{background:var(--bg);color:var(--cream);font-family:var(--font-b);font-size:19px;line-height:1.65}
+#waves{position:fixed;inset:0;width:100%;height:100%;z-index:0}
 main,nav{position:relative;z-index:1}
 a{color:inherit}
-a:focus-visible,button:focus-visible{outline:3px solid var(--cream);outline-offset:4px}
+a:focus-visible{outline:3px solid var(--lime);outline-offset:4px}
 nav{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.2rem clamp(1.2rem,5vw,4rem);font-family:var(--font-d);font-size:.95rem}
 nav a{text-decoration:none}
-nav a:hover{text-decoration:underline;text-underline-offset:6px}
-.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;padding:2rem clamp(1.2rem,5vw,4rem)}
-h1{font-family:var(--font-d);font-size:clamp(3.2rem,17vw,16rem);line-height:.9;letter-spacing:-.03em;display:flex;flex-wrap:wrap;color:var(--cream);text-shadow:0 .04em 0 var(--deep)}
-h1 span{display:inline-block}
-.hero p{max-width:34ch;margin-top:2.2rem;font-size:clamp(1.2rem,2.4vw,1.7rem);line-height:1.4}
-section{padding:clamp(3.5rem,9vw,7rem) clamp(1.2rem,5vw,4rem);border-top:3px solid var(--ink)}
+nav a:hover{color:var(--lime)}
+.hero{min-height:90vh;display:flex;flex-direction:column;justify-content:flex-end;padding:2rem clamp(1.2rem,5vw,4rem) 4rem}
+h1{font-family:var(--font-d);font-size:clamp(3.2rem,17vw,16rem);line-height:.88;letter-spacing:-.04em;color:var(--cream)}
+.hero p{max-width:34ch;margin-top:2rem;font-size:clamp(1.2rem,2.4vw,1.7rem);line-height:1.4}
+.hero p b{background:var(--lime);color:var(--ink);padding:0 .3em;font-weight:normal}
+section{padding:clamp(3.5rem,9vw,7rem) clamp(1.2rem,5vw,4rem);background:var(--bg);border-top:2px solid var(--cream)}
 h2{font-family:var(--font-d);font-size:clamp(2rem,6vw,4.5rem);line-height:1;margin-bottom:2rem;letter-spacing:-.02em}
-.wrap{max-width:62rem}
+.wrap{max-width:60rem}
 .wrap p+p{margin-top:1.1rem}
 .projects{display:grid;gap:1.6rem;max-width:62rem}
-.proj{background:var(--ink);padding:clamp(1.3rem,3vw,2.2rem);border-left:10px solid var(--cream)}
+.proj{background:var(--ink);padding:clamp(1.3rem,3vw,2.2rem);border:2px solid var(--cream)}
 .proj h3{font-family:var(--font-d);font-size:1.5rem;margin-bottom:.6rem}
 .proj ul{margin:.9rem 0 1.2rem 1.2rem}
-.btn{display:inline-block;background:var(--cream);color:var(--ink);padding:.7rem 1.3rem;font-family:var(--font-d);font-size:.95rem;text-decoration:none;transition:transform .15s}
-.btn:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--deep)}
+.btn{display:inline-block;background:var(--lime);color:var(--ink);padding:.7rem 1.3rem;font-family:var(--font-d);font-size:.95rem;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--ink)}
 .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.6rem 2.4rem;max-width:62rem}
-.skills h3{font-family:var(--font-d);font-size:1.15rem;margin-bottom:.5rem}
+.skills h3{font-family:var(--font-d);font-size:1.15rem;margin-bottom:.5rem;color:var(--lime)}
 .skills li{list-style:none;padding:.15rem 0}
 .tl{max-width:62rem;display:grid;gap:1.6rem}
 .tl div{border-bottom:2px solid var(--deep);padding-bottom:1.2rem}
 .tl h3{font-family:var(--font-d);font-size:1.25rem}
-.contact a.big{font-family:var(--font-d);font-size:clamp(1.3rem,5vw,3.4rem);word-break:break-all;line-height:1.1}
 .contact p{margin-bottom:1.4rem}
+.contact a.big{font-family:var(--font-d);font-size:clamp(1.3rem,5vw,3.4rem);word-break:break-all;line-height:1.1}
 footer{position:relative;z-index:1;padding:2rem clamp(1.2rem,5vw,4rem);font-size:.9rem;background:var(--ink)}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{overflow-x:hidden}
+#bar{position:fixed;top:0;left:0;height:5px;width:100%;background:var(--lime);transform:scaleX(0);transform-origin:0 50%;z-index:5}
+#ring{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border:2px solid var(--lime);border-radius:50%;pointer-events:none;z-index:6;opacity:0;transition:width .2s,height .2s,margin .2s,background .2s,opacity .3s}
+#ring.on{opacity:1}
+#ring.big{width:64px;height:64px;margin:-32px 0 0 -32px;background:rgba(215,255,74,.18)}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.hero p{animation:up .9s .3s both}
+.hero p.type{animation-delay:.65s}
+.caret{display:inline-block;width:.12em;height:1em;background:var(--lime);margin-left:.1em;vertical-align:-.12em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.band{overflow:hidden;background:var(--lime);color:var(--ink);transform:rotate(-1.6deg);margin:1rem -2vw 2.5rem;font-family:var(--font-d);font-size:1.3rem;white-space:nowrap;border-block:3px solid var(--ink)}
+.band div{display:inline-block;padding:.7rem 0;animation:run 28s linear infinite}
+.band:hover div{animation-play-state:paused}
+.band span{margin:0 1.4rem}
+@keyframes run{to{transform:translateX(-50%)}}
+nav span a{background:linear-gradient(var(--lime),var(--lime)) 0 100%/0 3px no-repeat;transition:background-size .25s,color .2s}
+nav span a:hover{background-size:100% 3px}
+.skills li{transition:transform .2s}
+.skills li:hover{transform:translateX(10px)}
+.rv{opacity:0;transform:translateY(46px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.rv h2::after,.in h2::after{content:"";display:block;height:7px;background:var(--lime);margin-top:.7rem}
+.rv h2::after{width:0;transition:width .9s .25s ease}
+.rv.in h2::after{width:5rem}
+.st{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.in .st{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero p,.band div,.caret{animation:none}.rv,.st{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
-<canvas id="cloud" aria-hidden="true"></canvas>
+<canvas id="waves" aria-hidden="true"></canvas>
+<div id="bar" aria-hidden="true"></div>
+<div id="ring" aria-hidden="true"></div>
 <nav aria-label="Main">
 <a href="#top">Sameer Naik</a>
 <span><a href="#about">About</a> &nbsp; <a href="#projects">Projects</a> &nbsp; <a href="#skills">Skills</a> &nbsp; <a href="#learning">Learning</a> &nbsp; <a href="#contact">Contact</a></span>
 </nav>
 <main id="top">
 <header class="hero">
-<h1 aria-label="Sameer"><span aria-hidden="true">S</span><span aria-hidden="true">A</span><span aria-hidden="true">M</span><span aria-hidden="true">E</span><span aria-hidden="true">E</span><span aria-hidden="true">R</span></h1>
-<p>I build and learn cloud infrastructure on AWS, and I'm looking for a Cloud or DevOps internship.</p>
+<h1>SAMEER</h1>
+<p>I build and learn cloud infrastructure on AWS, and I'm looking for a <b>Cloud or DevOps internship</b>.</p>
+<p class="type">Right now I'm learning <b id="word">AWS</b><span class="caret"></span></p>
 </header>
+<div class="band" aria-hidden="true"><div><span>AWS</span><span>EC2</span><span>VPC</span><span>ALB</span><span>Auto Scaling</span><span>RDS</span><span>CloudWatch</span><span>Docker</span><span>Jenkins</span><span>Git</span><span>Linux</span><span>Nginx</span><span>AWS</span><span>EC2</span><span>VPC</span><span>ALB</span><span>Auto Scaling</span><span>RDS</span><span>CloudWatch</span><span>Docker</span><span>Jenkins</span><span>Git</span><span>Linux</span><span>Nginx</span></div></div>
 
 <section id="about">
 <h2>About me</h2>
@@ -114,40 +144,61 @@ footer{position:relative;z-index:1;padding:2rem clamp(1.2rem,5vw,4rem);font-size
 
 <script>
 (function(){
-var c=document.getElementById('cloud'),x=c.getContext('2d');
-var W,H,cell=13,mx=-999,my=-999;
-var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var c=document.getElementById('waves'),x=c.getContext('2d');
+var W,H,mx=-999,my=-999,gap=15,step=9,sv=0,ly=0;
+var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function hash(i,j){var n=Math.sin(i*127.1+j*311.7)*43758.5453;return n-Math.floor(n)}
 function sm(t){return t*t*(3-2*t)}
 function vn(px,py){var i=Math.floor(px),j=Math.floor(py),fx=sm(px-i),fy=sm(py-j);
 var a=hash(i,j),b=hash(i+1,j),d=hash(i,j+1),e=hash(i+1,j+1);
 return a+(b-a)*fx+(d-a)*fy+(a-b-d+e)*fx*fy}
-function fbm(px,py){var s=0,a=.55,f=1;for(var o=0;o<4;o++){s+=a*vn(px*f,py*f);f*=2.1;a*=.5}return s}
 function size(){W=c.width=innerWidth;H=c.height=innerHeight}
 function draw(t){
-x.clearRect(0,0,W,H);
-var sc=.0045,tt=t*.00002;
-var cols=Math.ceil(W/cell)+1,rows=Math.ceil(H/cell)+1;
+var tt=t*.00005;var dv=Math.abs(scrollY-ly);ly=scrollY;sv+=(Math.min(dv/30,1)-sv)*.08;
+x.fillStyle='#1d36e8';x.fillRect(0,0,W,H);
+x.lineWidth=1.4;
+var rows=Math.ceil(H/gap)+6;
 for(var r=0;r<rows;r++){
-for(var q=0;q<cols;q++){
-var px=q*cell+(r%2?cell/2:0),py=r*cell;
-var n=fbm(px*sc+tt*3,py*sc-tt);
-var m=fbm(px*sc*.5-tt*2+9,py*sc*.5+tt*2);
-var v=n*.7+m*.5;
-var dx=px-mx,dy=py-my,dd=dx*dx+dy*dy;
-if(dd<22500)v+=(1-Math.sqrt(dd)/150)*.1;
-var rad=(v-.42)*cell*1.15;
-if(rad<.5)continue;
-if(rad>cell*.62)rad=cell*.62;
-x.fillStyle=v>.78?'rgba(255,240,227,.55)':(v>.6?'rgba(40,3,2,.55)':'rgba(110,9,5,.6)');
-x.beginPath();x.arc(px,py,rad,0,6.2832);x.fill();
-}}
+var by=r*gap-30;
+x.beginPath();
+for(var px=0;px<=W+step;px+=step){
+var n=vn(px*.0035+tt*4,r*.07+tt)*.65+vn(px*.009-tt*3,r*.16)*.35;
+var env=Math.sin(Math.min(1,px/W)*Math.PI);
+var amp=(n-.35)*95*(.35+env*.65)*(1+sv*.7);
+var dx=px-mx,dy=by-my,dd=dx*dx+dy*dy;
+if(dd<30000)amp+=(1-Math.sqrt(dd)/173)*14;
+var y=by-Math.max(0,amp);
+if(px===0)x.moveTo(px,y);else x.lineTo(px,y);
+}
+x.strokeStyle='rgba(243,240,230,'+(.25+.5*(r/rows))+')';
+x.stroke();
+x.lineTo(W+step,H+20);x.lineTo(0,H+20);x.closePath();
+x.fillStyle='#1d36e8';x.fill();
+}
 }
 function loop(t){draw(t);requestAnimationFrame(loop)}
 size();
 addEventListener('resize',function(){size();if(still)draw(0)});
 addEventListener('pointermove',function(e){mx=e.clientX;my=e.clientY});
 if(still)draw(0);else requestAnimationFrame(loop);
+var bar=document.getElementById('bar'),ring=document.getElementById('ring'),rx=0,ry=0,tx=0,ty=0;
+function prog(){var m=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(m>0?scrollY/m:0)+')'}
+addEventListener('scroll',prog,{passive:true});prog();
+if(!still){
+var secs=document.querySelectorAll('section');
+secs.forEach(function(s){s.classList.add('rv');s.querySelectorAll('.proj,.skills>div,.tl>div,.wrap p,.contact>*:not(h2)').forEach(function(el,i){el.classList.add('st');el.style.transitionDelay=(.15+i*.12)+'s'})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var s=e.target;s.classList.add('in');io.unobserve(s);setTimeout(function(){s.querySelectorAll('.st').forEach(function(el){el.style.transitionDelay=''})},1800)}})},{threshold:.15});
+secs.forEach(function(s){io.observe(s)});
+document.querySelectorAll('.proj').forEach(function(p){
+p.addEventListener('pointermove',function(e){var r=p.getBoundingClientRect(),a=(e.clientX-r.left)/r.width-.5,b=(e.clientY-r.top)/r.height-.5;p.style.transitionDelay='0s';p.style.transform='perspective(800px) rotateY('+a*6+'deg) rotateX('+(-b*6)+'deg) translateY(-4px)'});
+p.addEventListener('pointerleave',function(){p.style.transform=''})});
+if(matchMedia('(hover:hover)').matches){ring.classList.add('on');
+addEventListener('pointermove',function(e){tx=e.clientX;ty=e.clientY});
+(function f(){rx+=(tx-rx)*.18;ry+=(ty-ry)*.18;ring.style.transform='translate('+rx+'px,'+ry+'px)';requestAnimationFrame(f)})();
+document.querySelectorAll('a').forEach(function(a){a.addEventListener('pointerenter',function(){ring.classList.add('big')});a.addEventListener('pointerleave',function(){ring.classList.remove('big')})})}
+var w=document.getElementById('word'),L=['AWS','Docker','Jenkins','Terraform','Linux','Python'],li=0,ci=3,del=true;
+(function ty(){var s=L[li];ci+=del?-1:1;w.textContent=s.slice(0,ci);var d=del?60:110;if(!del&&ci===s.length){del=true;d=1400}else if(del&&ci===0){del=false;li=(li+1)%L.length;d=350}setTimeout(ty,d)})();
+}
 })();
 </script>
 </body>
